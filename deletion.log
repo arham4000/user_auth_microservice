@@ -1,0 +1,21 @@
+2026-02-23 12:50:37,931 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 12:50:37,931 - [33mPress CTRL+C to quit[0m
+2026-02-23 12:51:04,860 - 127.0.0.1 - - [23/Feb/2026 12:51:04] "[35m[1mPOST /register HTTP/1.1[0m" 201 -
+2026-02-23 12:51:04,863 - 127.0.0.1 - - [23/Feb/2026 12:51:04] "POST /authenticate HTTP/1.1" 200 -
+2026-02-23 12:51:04,872 - User john_doe deleted successfully for client client_123
+2026-02-23 12:51:04,872 - 127.0.0.1 - - [23/Feb/2026 12:51:04] "DELETE /delete HTTP/1.1" 200 -
+2026-02-23 12:51:04,874 - 127.0.0.1 - - [23/Feb/2026 12:51:04] "[31m[1mPOST /authenticate HTTP/1.1[0m" 401 -
+2026-02-23 18:16:25,462 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 18:16:25,462 - [33mPress CTRL+C to quit[0m
+2026-02-23 18:16:36,000 - 127.0.0.1 - - [23/Feb/2026 18:16:36] "[35m[1mPOST /register HTTP/1.1[0m" 201 -
+2026-02-23 18:16:36,003 - 127.0.0.1 - - [23/Feb/2026 18:16:36] "POST /authenticate HTTP/1.1" 200 -
+2026-02-23 18:16:36,012 - User john_doe deleted successfully for client client_123
+2026-02-23 18:16:36,012 - 127.0.0.1 - - [23/Feb/2026 18:16:36] "DELETE /delete HTTP/1.1" 200 -
+2026-02-23 18:16:36,015 - 127.0.0.1 - - [23/Feb/2026 18:16:36] "[31m[1mPOST /authenticate HTTP/1.1[0m" 401 -
+2026-02-23 18:17:38,863 - 127.0.0.1 - - [23/Feb/2026 18:17:38] "[35m[1mPOST /register HTTP/1.1[0m" 201 -
+2026-02-23 18:17:43,868 - 127.0.0.1 - - [23/Feb/2026 18:17:43] "POST /authenticate HTTP/1.1" 200 -
+2026-02-23 18:17:48,880 - User john_doe deleted successfully for client client_123
+2026-02-23 18:17:48,880 - 127.0.0.1 - - [23/Feb/2026 18:17:48] "DELETE /delete HTTP/1.1" 200 -
+2026-02-23 18:17:53,885 - 127.0.0.1 - - [23/Feb/2026 18:17:53] "[31m[1mPOST /authenticate HTTP/1.1[0m" 401 -
